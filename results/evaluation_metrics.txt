@@ -1,0 +1,12 @@
+This file is populated by running:
+    python src/run_pipeline.py
+
+The script writes:
+- evaluation_metrics.csv
+- tuning_summary.txt
+- PCA variance and plots
+- feature importance / RFE / chi-square tables
+- clustering comparison tables
+- ROC curve and confusion matrix
+
+Do not invent or pre-fill performance scores. Report the measured results from your own run.

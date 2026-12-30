@@ -1,0 +1,20 @@
+{
+  "model_name": "Tuned Logistic Regression",
+  "features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "positive_class": "heart disease (original target > 0)",
+  "random_state": 42
+}

@@ -1,0 +1,7 @@
+1) Install Ngrok and authenticate your account using the official Ngrok instructions.
+2) Start the app:
+   streamlit run ui/app.py
+3) In another terminal:
+   ngrok http 8501
+4) Share the HTTPS forwarding URL shown by Ngrok. The URL may change between sessions.
+Never expose secrets or collect identifiable medical information in this demo.
